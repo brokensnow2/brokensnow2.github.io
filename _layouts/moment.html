@@ -1,0 +1,27 @@
+---
+layout: default
+---
+
+<article class="moment-detail">
+  <a class="moment-back" href="{{ '/moments/' | relative_url }}">
+    <span aria-hidden="true">←</span>
+    <span data-en="All moments" data-zh="全部动态">All moments</span>
+  </a>
+
+  <header class="moment-detail-header">
+    <div class="moment-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
+      <span class="moment-type">{{ page.icon | default: "📝" }} {{ page.type_label | default: page.type | default: "随记" }}</span>
+    </div>
+  </header>
+
+  {% if page.media %}
+    <figure class="moment-detail-media">
+      <img src="{{ page.media | relative_url }}" alt="{{ page.title }}">
+    </figure>
+  {% endif %}
+
+  <div class="moment-detail-content">
+    {{ content }}
+  </div>
+</article>
