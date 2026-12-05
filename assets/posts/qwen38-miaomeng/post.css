@@ -1,0 +1,197 @@
+/* Article figures and native disclosures for the Qwen 64K write-up. */
+.qwen-journal {
+  --qwen-accent: #13766e;
+  --qwen-ink: #1d3339;
+  --qwen-muted: #486169;
+  --qwen-line: #c9dedf;
+  --qwen-surface: #f1f8f7;
+  margin: 1.65rem 0;
+  color: var(--qwen-ink);
+}
+
+.qwen-journal figcaption {
+  margin-bottom: .85rem;
+  font-weight: 650;
+}
+
+.qwen-journal-route ol {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: .8rem;
+  padding: .95rem 0 0;
+  margin: 0;
+  border-top: 2px solid var(--qwen-line);
+  list-style: none;
+}
+
+.qwen-journal-route li {
+  position: relative;
+  min-width: 0;
+}
+
+.qwen-journal-route li::before {
+  position: absolute;
+  top: -1.29rem;
+  left: 0;
+  width: .55rem;
+  height: .55rem;
+  border-radius: 50%;
+  background: var(--qwen-accent);
+  content: "";
+}
+
+.qwen-journal-route a {
+  color: var(--qwen-accent);
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.qwen-journal-route span {
+  display: block;
+  margin-top: .25rem;
+  color: var(--qwen-muted);
+  font-size: .88em;
+}
+
+.qwen-journal-details {
+  padding: .75rem 1rem;
+  border: 1px solid var(--qwen-line);
+  border-radius: .45rem;
+  background: var(--qwen-surface);
+}
+
+.qwen-journal-details summary {
+  padding: .2rem 0;
+  cursor: pointer;
+  color: var(--qwen-accent);
+  font-weight: 650;
+}
+
+.qwen-journal-details > :last-child:not(summary) {
+  margin-bottom: .2rem;
+}
+
+.qwen-journal-segments {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: .32rem;
+}
+
+.qwen-journal-segments span {
+  display: grid;
+  place-items: center;
+  min-height: 2rem;
+  border-bottom: 3px solid var(--qwen-accent);
+  border-radius: .2rem .2rem 0 0;
+  background: var(--qwen-surface);
+  font-variant-numeric: tabular-nums;
+}
+
+.qwen-journal-chunks p {
+  margin: .55rem 0 0;
+  color: var(--qwen-muted);
+  font-size: .9em;
+}
+
+.qwen-journal-memory {
+  padding: 1rem;
+  border-radius: .45rem;
+  background: var(--qwen-surface);
+}
+
+.qwen-journal-axis {
+  display: flex;
+  justify-content: space-between;
+  gap: .25rem;
+  margin: 0 0 .25rem 3.15rem;
+  color: var(--qwen-muted);
+  font-size: .8em;
+  font-variant-numeric: tabular-nums;
+}
+
+.qwen-journal-memory dl,
+.qwen-journal-dialogue dl {
+  margin: 0;
+}
+
+.qwen-journal-memory dl > div {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr);
+  gap: .65rem;
+}
+
+.qwen-journal-memory dl > div + div {
+  margin-top: .9rem;
+}
+
+.qwen-journal-memory dd,
+.qwen-journal-dialogue dd {
+  margin: 0;
+}
+
+.qwen-journal-memory dt,
+.qwen-journal-memory strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.qwen-journal-track {
+  height: .65rem;
+  margin: .2rem 0 .3rem;
+  border-radius: .2rem;
+  background: var(--qwen-line);
+}
+
+.qwen-journal-track span {
+  display: block;
+  width: var(--fill);
+  height: 100%;
+  border-radius: inherit;
+  background: var(--qwen-accent);
+}
+
+.qwen-journal-memory small {
+  display: block;
+  color: var(--qwen-muted);
+  font-size: .85em;
+}
+
+.qwen-journal-dialogue blockquote {
+  margin: 0 0 .85rem;
+  padding: .55rem .8rem;
+  border-left: 3px solid var(--qwen-accent);
+  background: var(--qwen-surface);
+  color: var(--qwen-ink);
+}
+
+.qwen-journal-dialogue dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .85rem;
+}
+
+.qwen-journal-dialogue dt {
+  margin-bottom: .2rem;
+  color: var(--qwen-accent);
+}
+
+@media (max-width: 43rem) {
+  .qwen-journal-route ol {
+    grid-template-columns: 1fr;
+    gap: .65rem;
+    padding: 0 0 0 1rem;
+    border-top: 0;
+    border-left: 2px solid var(--qwen-line);
+  }
+
+  .qwen-journal-route li::before {
+    top: .48rem;
+    left: -1.34rem;
+  }
+}
+
+@media (max-width: 30rem) {
+  .qwen-journal-dialogue dl {
+    grid-template-columns: 1fr;
+  }
+}
