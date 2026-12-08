@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 480">
+  <defs>
+    <linearGradient id="spSky" x2="0" y2="1"><stop stop-color="#f7c9d2" stop-opacity=".7"/><stop offset="1" stop-color="#fef4ea" stop-opacity=".3"/></linearGradient>
+    <linearGradient id="spGround" x2="0" y2="1"><stop stop-color="#dceacd"/><stop offset="1" stop-color="#aac5a4"/></linearGradient>
+    <g id="spBlossom">
+      <path d="M0-3C-11-16-21-2-11 6-23 10-11 23 1 15 7 26 22 19 18 8 31 4 21-10 10-5 9-17-2-17 0-3Z" fill="#f6d3db"/>
+      <circle cx="4" cy="6" r="3.3" fill="#cb8095"/>
+    </g>
+  </defs>
+  <path d="M47 322c-33-49-14-121 32-166 48-46 145-80 224-46 73 31 116 101 102 167-9 43-60 81-129 84-101 5-201 4-229-39Z" fill="url(#spSky)"/>
+  <circle cx="111" cy="194" r="35" fill="#fff1ca"/>
+  <path d="M41 314q69-71 145-46t152 6q33-12 65 5l2 69H39Z" fill="#b0c6ab"/>
+  <path d="M22 347q57-36 134-24 101 10 152-18 52-21 96 8 35 23 8 65-38 73-159 76T72 428q-59-27-50-81Z" fill="url(#spGround)" stroke="#9fb99b" stroke-width="1.2"/>
+  <path d="M287 327c-26 16-52 26-64 30-29 9-27 21 11 24 62 5 53 34 28 70l-59 2c32-29 73-53 27-61-74-8-53-34-18-45 15-4 43-13 62-23Z" fill="#f2e5cd"/>
+  <path d="M316 363c6-57-4-103-16-143m15 66c11-28 37-60 63-77m-71 43c-12-33-34-54-70-76m83 101c-3-36 3-63 14-91" fill="none" stroke="#8b6a61" stroke-linecap="round" stroke-width="8"/>
+  <path d="M212 211c-31-38 2-66 49-61 21-35 76-38 104-3 44-2 66 31 47 63 20 28-8 52-41 49-16 26-53 31-80 10-40 14-67-10-65-32-17-1-20-9-14-26Z" fill="#da9bab"/>
+  <path d="M213 192c-8-31 28-50 52-42 20-37 72-30 91 1 30-12 62 11 55 34-5 16-24 21-40 14-7 25-39 33-62 13-14 16-38 16-52 2-25 11-47-2-44-22Z" fill="#eab9c4"/>
+  <g>
+    <use href="#spBlossom" transform="translate(248 186) scale(.7)"/><use href="#spBlossom" transform="translate(303 154) scale(.85)"/>
+    <use href="#spBlossom" transform="translate(347 188) scale(.65)"/><use href="#spBlossom" transform="translate(385 171) scale(.55)"/>
+    <use href="#spBlossom" transform="translate(268 228) scale(.5)"/><use href="#spBlossom" transform="translate(365 235) scale(.57)"/>
+  </g>
+  <path d="M72 395q7-28 17-36m-6 34q10-19 18-23m281 4q-7-21-14-28m7 28q8-19 16-26" stroke="#6f9a7c" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <g fill="#e694a5"><ellipse cx="99" cy="338" rx="4" ry="2.5" transform="rotate(25 99 338)"/><ellipse cx="194" cy="226" rx="5" ry="3" transform="rotate(-15 194 226)"/><ellipse cx="215" cy="274" rx="4" ry="2.5"/><ellipse cx="357" cy="304" rx="4" ry="2.5"/><ellipse cx="337" cy="396" rx="4" ry="2.5"/></g>
+</svg>

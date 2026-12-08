@@ -1,0 +1,248 @@
+/* The scene and weather sit outside the reading column. */
+:root[data-season] {
+  --season-width: 1100px;
+  --season-canvas: #d0e2f2;
+  --season-haze: #e8f1fb;
+  --season-paper: #fbfdffef;
+  --season-card: #f7fbff;
+  --season-line: #d1e2ee;
+  --season-ink: #24384a;
+  --season-accent: #21618b;
+  --season-nav: #192c40;
+  --season-nav-text: #e1ecf5;
+  --season-overlay: rgba(39, 80, 120, .5);
+  --season-detail: #8eafca;
+  --season-particle: #fff;
+  --season-particle-shadow: #6090b0aa;
+  --season-particle-shape: 50%;
+  --season-particle-scale: 1;
+  --season-travel: 0deg;
+  --season-from: -8vh;
+  --season-to: 112vh;
+  --season-cap-art: url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 166 18%27%3E%3Cpath d=%27M0 10C3 7 5 7 9 6C15 4 21 8 27 5C35 1 42 2 49 5C56 7 61 5 68 3C77 0 84 2 92 6C101 10 107 5 116 5C125 5 132 8 138 6C148 3 157 4 166 9V13C155 14 152 16 143 14C135 12 130 14 122 14C114 15 112 12 105 13C94 14 93 17 84 15C75 13 69 15 63 15C55 14 53 18 46 17C37 15 35 13 27 15C18 16 11 12 0 14Z%27 fill=%27%23fff%27 stroke=%27%23d8e8f4%27 stroke-width=%271%27/%3E%3C/svg%3E");
+
+
+}
+
+:root[data-season='spring'] {
+  --season-canvas: #e6efe4;
+  --season-haze: #fff3f4;
+  --season-paper: #fffdfbef;
+  --season-card: #fff8f9;
+  --season-line: #e7d7de;
+  --season-ink: #313e36;
+  --season-accent: #3b634b;
+  --season-nav: #293e34;
+  --season-nav-text: #eef5e7;
+  --season-overlay: rgba(54, 93, 72, .55);
+  --season-detail: #d595a8;
+  --season-particle: #df9eaf;
+  --season-particle-shadow: #c3788c33;
+  --season-particle-shape: 75% 20% 65% 35%;
+  --season-particle-scale: 1.35;
+  --season-travel: 280deg;
+}
+
+:root[data-season='summer'] {
+  --season-canvas: #dfefed;
+  --season-haze: #f6fcf0;
+  --season-paper: #fbfff9ef;
+  --season-card: #f4fbf6;
+  --season-line: #c9e3d8;
+  --season-ink: #253e38;
+  --season-accent: #245f55;
+  --season-nav: #1f3a38;
+  --season-nav-text: #e9f7ef;
+  --season-overlay: rgba(30, 85, 78, .52);
+  --season-detail: #78bdae;
+  --season-particle: #fff8bc;
+  --season-particle-shadow: #e6b74799;
+  --season-from: 108vh;
+  --season-to: -6vh;
+}
+
+:root[data-season='autumn'] {
+  --season-canvas: #f3e8d8;
+  --season-haze: #fff6e8;
+  --season-paper: #fffdf8ef;
+  --season-card: #fdf7ed;
+  --season-line: #ead8c0;
+  --season-ink: #49382d;
+  --season-accent: #854822;
+  --season-nav: #443124;
+  --season-nav-text: #f9ecdc;
+  --season-overlay: rgba(108, 61, 42, .48);
+  --season-detail: #d09561;
+  --season-particle: #bf773c;
+  --season-particle-shadow: #9a562b40;
+  --season-particle-shape: 80% 12% 75% 24%;
+  --season-particle-scale: 1.45;
+  --season-travel: 390deg;
+}
+
+[data-season] body {
+  background: radial-gradient(ellipse at 90% 62%, var(--season-haze), transparent 45%),
+    linear-gradient(150deg, var(--season-haze), var(--season-canvas) 66%);
+  background-attachment: fixed;
+  color: var(--season-ink);
+}
+
+[data-season] .page-header {
+  position: relative;
+  background-image: linear-gradient(115deg, rgba(20, 31, 46, .88), var(--season-overlay)),
+    url("../anime-header.jpg") !important;
+}
+
+[data-season] .page-header > :is(.project-name, .project-tagline, .btn) {
+  position: relative;
+  z-index: 1;
+}
+
+[data-season] .site-nav {
+  position: relative;
+  z-index: 2;
+  background: var(--season-nav);
+  border-bottom: 1px solid var(--season-line);
+}
+
+[data-season] .site-nav :is(a, .lang-toggle) { color: var(--season-nav-text); }
+[data-season] .site-nav a:hover { text-decoration: underline; }
+
+[data-season] .main-content {
+  position: relative;
+  z-index: 1;
+  background: var(--season-paper);
+  border-inline: 1px solid var(--season-line);
+  border-bottom: 1px solid var(--season-line);
+  box-shadow: 0 22px 42px -32px var(--season-detail);
+}
+
+[data-season] .main-content :is(h1, h2, h3, h4, a) { color: var(--season-accent); }
+[data-season] .main-content > hr { background: var(--season-line); }
+[data-season] .main-content .moment-marker {
+  background: var(--season-card);
+  border-color: var(--season-line);
+  box-shadow: 0 0 0 5px var(--season-paper);
+}
+
+[data-season] .main-content :is(.interest-card, .post-item, .moment-card) {
+  position: relative;
+  background: var(--season-card);
+  border-color: var(--season-line);
+}
+
+[data-season] .main-content .moment-card { border-left-color: var(--season-detail); }
+
+/* The ridge sits on the title and card edges, never on the text. */
+[data-season='winter'] .main-content > :is(h1, h2),
+[data-season='winter'] .page-header .project-name { position: relative; }
+
+[data-season='winter'] .main-content > :is(h1, h2)::before,
+[data-season='winter'] .page-header .project-name::before,
+[data-season='winter'] .main-content :is(.interest-card, .post-item, .moment-card)::before {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  inset-block-start: -.47rem;
+  inset-inline-start: .6rem;
+  width: min(56%, 10.4rem);
+  height: 1rem;
+  background: var(--season-cap-art) left center / 100% 100% no-repeat;
+  filter: drop-shadow(0 1px 1px #7898b033);
+}
+
+[data-season='winter'] .page-header .project-name::before {
+  width: min(9rem, 40%);
+  inset-inline-start: 50%;
+  transform: translateX(-50%);
+  height: .9rem;
+  background: var(--season-cap-art) center / 100% 100% no-repeat;
+}
+
+[data-season='winter'] .main-content > :is(h1, h2)::before {
+  inset-inline-start: 0;
+  inset-block-start: -.65rem;
+  width: min(6rem, 46%);
+  height: .75rem;
+  background: var(--season-cap-art) left bottom / 100% 100% no-repeat;
+}
+
+[data-season='winter'] .main-content .moment-card::before {
+  inset-block-start: -.35rem;
+  z-index: 1;
+}
+
+.season-scene {
+  position: absolute;
+  z-index: 0;
+  right: .5rem;
+  bottom: .15rem;
+  width: clamp(5.5rem, 16vw, 10rem);
+  opacity: .9;
+  pointer-events: none;
+  user-select: none;
+}
+
+.season-scene img { display: block; width: 100%; height: auto; }
+
+.season-sky {
+  position: fixed;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.season-sky i {
+  position: absolute;
+  left: var(--x);
+  top: 0;
+  width: var(--size);
+  height: calc(var(--size) * var(--season-particle-scale));
+  border-radius: var(--season-particle-shape);
+  background: var(--season-particle);
+  box-shadow: 0 0 .3rem var(--season-particle-shadow);
+  opacity: var(--alpha);
+  animation: season-drift var(--speed) linear var(--delay) infinite both;
+}
+
+@keyframes season-drift {
+  from { transform: translate3d(0, var(--season-from), 0) rotate(0deg); }
+  to { transform: translate3d(var(--wind), var(--season-to), 0) rotate(var(--season-travel)); }
+}
+
+[data-season-motion='off'] .season-sky { display: none; }
+.season-tab-hidden .season-sky i { animation-play-state: paused; }
+
+
+@media (min-width: 1200px) {
+  [data-season] .main-content { max-width: min(var(--season-width), calc(100% - 20rem)); }
+  .season-scene {
+    position: fixed;
+    right: clamp(.25rem, calc((100vw - 1600px) / 10), 2.5rem);
+    bottom: clamp(.55rem, 4vh, 2.25rem);
+    width: clamp(9rem, calc((100vw - var(--season-width)) / 2 - 1.2rem), 23rem);
+    opacity: 1;
+  }
+  .season-sky::after {
+    content: '';
+    position: absolute;
+    left: -6vw;
+    bottom: -9vh;
+    width: 26vw;
+    height: 31vh;
+    border-radius: 50%;
+    background: radial-gradient(ellipse, var(--season-detail), transparent 70%);
+    opacity: .23;
+  }
+}
+
+@media (max-width: 640px) {
+  .season-sky i:nth-child(n+12) { display: none; }
+  .season-scene { opacity: .77; }
+  [data-season] .main-content { border-inline: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .season-sky { display: none; }
+}
