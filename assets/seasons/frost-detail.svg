@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 30">
+  <style>g{display:none}g:target{display:inline}</style>
+  <g id="icicles" stroke="#a9c9de" stroke-linejoin="round" fill="#e8f5fe">
+    <path d="M9 1h68Q71 5 66 5l-4 12-3-11-10 1-5 20-4-19-9-2-5 12-3-13-8-1Z"/>
+    <path d="m43 8 1 13m18-14v5" stroke="#fff" stroke-linecap="round"/>
+  </g>
+  <g id="flakes" stroke="#93b8d1" stroke-width="1.5" stroke-linecap="round" fill="none">
+    <path d="M24 6v17m-7-13 14 9m0-9-14 9m5-11 2 2 2-2m-4 13 2-2 2 2M47 5v10m-4-8 8 6m0-6-8 6M63 13v12m-5-9 10 6m0-6-10 6"/>
+  </g>
+</svg>

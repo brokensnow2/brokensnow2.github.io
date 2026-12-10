@@ -134,43 +134,137 @@
 [data-season] .main-content .moment-card { border-left-color: var(--season-detail); }
 
 /* The ridge sits on the title and card edges, never on the text. */
-[data-season='winter'] .main-content > :is(h1, h2),
-[data-season='winter'] .page-header .project-name { position: relative; }
+[data-season='winter'] .main-content > h2 { position: relative; }
 
-[data-season='winter'] .main-content > :is(h1, h2)::before,
-[data-season='winter'] .page-header .project-name::before,
-[data-season='winter'] .main-content :is(.interest-card, .post-item, .moment-card)::before {
+[data-season='winter'] .main-content > h2::before,
+[data-season='winter'] .main-content :is(.interest-card, .post-item, .moment-entry)::before {
   content: '';
   position: absolute;
   pointer-events: none;
-  inset-block-start: -.47rem;
-  inset-inline-start: .6rem;
-  width: min(56%, 10.4rem);
-  height: 1rem;
+  inset-block-start: -.36rem;
+  inset-inline-start: .2rem;
+  width: min(76%, 14rem);
+  height: .73rem;
   background: var(--season-cap-art) left center / 100% 100% no-repeat;
-  filter: drop-shadow(0 1px 1px #7898b033);
+  filter: drop-shadow(0 1px 1px #628ca74d);
 }
 
-[data-season='winter'] .page-header .project-name::before {
-  width: min(9rem, 40%);
-  inset-inline-start: 50%;
-  transform: translateX(-50%);
-  height: .9rem;
-  background: var(--season-cap-art) center / 100% 100% no-repeat;
+[data-season='winter'] .main-content :is(.interest-card, .post-item):nth-child(even)::before {
+  inset-inline-start: auto;
+  inset-inline-end: .25rem;
+  width: min(54%, 9rem);
+  height: .83rem;
+  transform: scaleX(-1);
+  background-image: url('./snow-drift.svg');
 }
 
-[data-season='winter'] .main-content > :is(h1, h2)::before {
+[data-season='winter'] .main-content :is(.interest-card, .post-item):nth-child(3n)::before {
+  width: min(88%, 17rem);
+  height: .53rem;
+  inset-block-start: -.24rem;
+}
+
+[data-season='winter'] .main-content > h2::before {
   inset-inline-start: 0;
-  inset-block-start: -.65rem;
+  inset-block-start: -.23rem;
   width: min(6rem, 46%);
   height: .75rem;
   background: var(--season-cap-art) left bottom / 100% 100% no-repeat;
 }
 
-[data-season='winter'] .main-content .moment-card::before {
-  inset-block-start: -.35rem;
-  z-index: 1;
+[data-season='winter'] .main-content .moment-entry::before {
+  grid-column: 2;
+  grid-row: 1;
+  z-index: 2;
+  background-image: url('./snow-drift.svg');
 }
+
+[data-season='winter'] .main-content .moment-entry:nth-child(even)::before {
+  inset-inline-start: auto;
+  inset-inline-end: .25rem;
+  width: min(60%, 11rem);
+  transform: scaleX(-1);
+  background-image: var(--season-cap-art);
+}
+
+/* Let the brim meet the top of the heading. Keep the text unobstructed. */
+[data-season='winter'] :is(.main-content h1, .page-header .project-name) { position: relative; }
+[data-season='winter'] :is(.main-content h1, .page-header .project-name)::before {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  inset-block-start: -1.65em;
+  inset-inline-start: -.3em;
+  width: 2.35em;
+  height: 1.84em;
+  background: url('./santa-hat.svg') center / contain no-repeat;
+  transform: rotate(-12deg);
+  filter: drop-shadow(0 2px 2px #17263844);
+}
+
+[data-season='winter'] .page-header .project-name::before {
+  inset-inline-start: calc(50% - 2.15em);
+}
+
+[data-season='winter'] .main-content:has(h1) { padding-block-start: 3.4rem; }
+
+[data-season='winter'] .main-content :is(.interest-card, .post-item, .moment-entry)::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  inset-block-start: -1px;
+  inset-inline-end: .7rem;
+  width: 2.65rem;
+  height: .95rem;
+  background: url('./frost-detail.svg#icicles') center / contain no-repeat;
+}
+
+[data-season='winter'] .main-content :is(.interest-card, .post-item, .moment-entry):nth-child(even)::after {
+  inset-inline-end: auto;
+  inset-inline-start: .65rem;
+  background-image: url('./frost-detail.svg#flakes');
+}
+
+[data-season='winter'] .main-content .moment-entry::after {
+  grid-column: 2;
+  grid-row: 1;
+  z-index: 2;
+}
+
+[data-season='spring'] { --season-ornament: url('./warm-details.svg#spring'); }
+[data-season='summer'] { --season-ornament: url('./warm-details.svg#summer'); }
+[data-season='autumn'] { --season-ornament: url('./warm-details.svg#autumn'); }
+
+[data-season]:not([data-season='winter']) :is(.main-content h1, .page-header .project-name) { position: relative; }
+[data-season]:not([data-season='winter']) :is(.main-content h1, .page-header .project-name)::before {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  inset-block-start: -1.12em;
+  inset-inline-start: -.22em;
+  width: 2.25em;
+  height: 1.35em;
+  background: var(--season-ornament) center / contain no-repeat;
+}
+
+[data-season]:not([data-season='winter']) .page-header .project-name::before {
+  inset-inline-start: calc(50% - 2em);
+}
+
+[data-season]:not([data-season='winter']) .main-content:has(h1) { padding-block-start: 3rem; }
+
+[data-season]:not([data-season='winter']) .main-content :is(.interest-card, .post-item, .moment-entry):nth-child(3n + 1)::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  inset-block-start: -.68rem;
+  inset-inline-end: .55rem;
+  width: 2.45rem;
+  height: 1.45rem;
+  background: var(--season-ornament) center / contain no-repeat;
+}
+
+[data-season]:not([data-season='winter']) .main-content .moment-entry::after { grid-column: 2; grid-row: 1; z-index: 2; }
 
 .season-scene {
   position: absolute;
