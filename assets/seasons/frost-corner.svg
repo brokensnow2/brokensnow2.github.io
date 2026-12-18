@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <g fill="none" stroke="#7ea8c9" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Primary crystal rays radiating from top-right corner -->
+    <g stroke-width="1.4" opacity=".62">
+      <path d="M240 0 118 122"/>
+      <path d="M240 0 68 46"/>
+      <path d="M240 0 194 172"/>
+      <path d="M240 0 156 26"/>
+      <path d="M240 0 214 84"/>
+    </g>
+    <!-- Feather branches -->
+    <g stroke-width="1.15" opacity=".5">
+      <path d="M196 44 196 20m0 24 24 0"/>
+      <path d="M168 72 167 45m1 27 27 1"/>
+      <path d="M142 98 142 78m0 20 20 0"/>
+      <path d="M140 27 125 14m15 13-10 15"/>
+      <path d="M104 36 90 25m14 11-7 15"/>
+      <path d="M213 100 226 115m-13-15-15 10"/>
+      <path d="M204 136 216 149m-12-13-15 7"/>
+    </g>
+    <!-- Floating small geometric snowflakes -->
+    <g stroke-width="1.2" opacity=".58">
+      <path d="M96 86v18m-7.8-13.5 15.6 9m0-9-15.6 9"/>
+      <path d="M164 148v14m-6-10.5 12 7m0-7-12 7"/>
+      <path d="M52 24v12m-5.2-9 10.4 6m0-6-10.4 6"/>
+    </g>
+  </g>
+  <!-- Subtle frost sparkles -->
+  <g fill="#9fc4df" opacity=".52">
+    <path d="M126 62l2.2 5.8 5.8 2.2-5.8 2.2-2.2 5.8-2.2-5.8-5.8-2.2 5.8-2.2Z"/>
+    <path d="M180 110l1.6 4.4 4.4 1.6-4.4 1.6-1.6 4.4-1.6-4.4-4.4-1.6 4.4-1.6Z"/>
+    <circle cx="78" cy="64" r="1.8"/>
+    <circle cx="144" cy="128" r="1.6"/>
+    <circle cx="206" cy="190" r="1.5"/>
+  </g>
+</svg>

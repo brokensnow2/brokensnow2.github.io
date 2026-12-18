@@ -1,0 +1,61 @@
+{%- assign is_post = false -%}
+{%- if page.layout == 'post' -%}{%- assign is_post = true -%}{%- endif -%}
+{%- assign is_moment = false -%}
+{%- if page.collection == 'moments' -%}{%- assign is_moment = true -%}{%- endif -%}
+<header class="page-header hero{% if include.is_home %} hero--home{% elsif is_post %} hero--post{% elsif is_moment %} hero--moment{% else %} hero--page{% endif %}">
+  <div class="hero-inner">
+    {%- if include.is_home %}
+      <p class="hero-eyebrow">{{ site.title }} <span aria-hidden="true">·</span> {{ site.description }}</p>
+      <h1 class="project-name">{{ site.author | default: site.title }}</h1>
+      <p class="project-tagline" data-en="Embodied AI · Vision-and-Language Navigation · Robotics — plus music, games and small hardware." data-zh="具身智能 · 视觉语言导航 · 机器人 —— 也写音乐、玩游戏、折腾硬件。">Embodied AI · Vision-and-Language Navigation · Robotics — plus music, games and small hardware.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{{ '/posts/' | relative_url }}"><span data-en="Read the posts" data-zh="看文章">Read the posts</span> <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="{{ '/moments/' | relative_url }}" data-en="Moments" data-zh="动态">Moments</a>
+        <a class="btn btn-ghost" href="{{ '/about/' | relative_url }}" data-en="About me" data-zh="关于我">About me</a>
+      </div>
+    {%- elsif is_post %}
+      {%- assign plain = page.content | strip_html | strip_newlines -%}
+      {%- assign chars = plain | size -%}
+      {%- assign words = plain | number_of_words -%}
+      {%- assign word_ratio = words | times: 10 -%}
+      {%- if word_ratio > chars -%}
+        {%- assign minutes = words | divided_by: 220 | plus: 1 -%}
+      {%- else -%}
+        {%- assign minutes = chars | divided_by: 450 | plus: 1 -%}
+      {%- endif -%}
+      {%- if page.categories.size > 0 %}
+      <div class="hero-tags">
+        {%- for cat in page.categories limit:4 %}<span class="tag">{{ cat }}</span>{% endfor -%}
+      </div>
+      {%- endif %}
+      <h1 class="project-name">{{ page.title }}</h1>
+      {%- if page.description %}
+      <p class="project-tagline">{{ page.description }}</p>
+      {%- endif %}
+      <p class="hero-meta">
+        <span class="hero-meta-item">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
+        </span>
+        <span class="hero-meta-item">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span data-en="{{ minutes }} min read" data-zh="约 {{ minutes }} 分钟">{{ minutes }} min read</span>
+        </span>
+      </p>
+    {%- elsif is_moment %}
+      <p class="hero-meta hero-meta--top">
+        <span class="tag">{{ page.icon | default: "📝" }} {{ page.type_label | default: page.type | default: "随记" }}</span>
+        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
+      </p>
+      <h1 class="project-name">{{ page.title }}</h1>
+      {%- if page.description %}
+      <p class="project-tagline">{{ page.description }}</p>
+      {%- endif %}
+    {%- else %}
+      <h1 class="project-name"{% if page.title_zh %} data-en="{{ page.title | escape }}" data-zh="{{ page.title_zh | escape }}"{% endif %}>{{ page.title | default: site.title }}</h1>
+      {%- if page.description %}
+      <p class="project-tagline"{% if page.description_zh %} data-en="{{ page.description | escape }}" data-zh="{{ page.description_zh | escape }}"{% endif %}>{{ page.description }}</p>
+      {%- endif %}
+    {%- endif %}
+  </div>
+</header>

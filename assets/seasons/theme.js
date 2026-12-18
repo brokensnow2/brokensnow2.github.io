@@ -36,14 +36,16 @@
     sky.className = 'season-sky';
     sky.setAttribute('aria-hidden', 'true');
     var particles = document.createDocumentFragment();
-    for (var i = 0; i < 30; i++) {
+    for (var i = 0; i < 48; i++) {
       var p = document.createElement('i');
-      p.style.setProperty('--x', ((i * 37 + 3) % 100) + '%');
-      p.style.setProperty('--size', (2 + (i * 7 % 11) / 2) + 'px');
-      p.style.setProperty('--speed', (12 + (i * 13 % 23)) + 's');
-      p.style.setProperty('--delay', '-' + (2 + (i * 11 % 29)) + 's');
-      p.style.setProperty('--wind', (i % 2 ? 1 : -1) * (18 + i * 7 % 43) + 'px');
-      p.style.setProperty('--alpha', (0.48 + (i * 3 % 11) / 24).toFixed(2));
+      p.style.setProperty('--x', ((i * 41 + 5) % 98) + '%');
+      p.style.setProperty('--size', (2.5 + (i * 7 % 11) / 2) + 'px');
+      p.style.setProperty('--speed', (5 + (i * 17 % 56) / 10).toFixed(1) + 's');
+      p.style.setProperty('--delay', '-' + (0.2 + (i * 23 % 102) / 10).toFixed(1) + 's');
+      p.style.setProperty('--wind', (i % 2 ? 1 : -1) * (22 + i * 7 % 48) + 'px');
+      p.style.setProperty('--sway', (i % 2 ? -1 : 1) * (12 + i * 11 % 22) + 'px');
+      p.style.setProperty('--spin-dir', i % 2 ? '1' : '-1');
+      p.style.setProperty('--alpha', (0.55 + (i * 3 % 11) / 24).toFixed(2));
       particles.appendChild(p);
     }
     sky.appendChild(particles);

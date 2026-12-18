@@ -2,9 +2,36 @@
 layout: default
 ---
 
-{{ content }}
+<div class="post-layout">
+  <article class="post-content" id="post-content">
+    {{ content }}
+  </article>
 
-<div class="comments-section">
+  <aside class="post-toc" aria-label="Table of contents" hidden>
+    <p class="post-toc-title" data-en="On this page" data-zh="本文目录">On this page</p>
+    <nav class="post-toc-list"></nav>
+  </aside>
+</div>
+
+{% if page.previous or page.next %}
+<nav class="post-pager" aria-label="More posts">
+  {% if page.previous %}
+    <a class="post-pager-link prev" href="{{ page.previous.url | relative_url }}">
+      <span class="post-pager-label" data-en="← Previous" data-zh="← 上一篇">← Previous</span>
+      <span class="post-pager-title">{{ page.previous.title }}</span>
+    </a>
+  {% else %}<span></span>{% endif %}
+  {% if page.next %}
+    <a class="post-pager-link next" href="{{ page.next.url | relative_url }}">
+      <span class="post-pager-label" data-en="Next →" data-zh="下一篇 →">Next →</span>
+      <span class="post-pager-title">{{ page.next.title }}</span>
+    </a>
+  {% endif %}
+</nav>
+{% endif %}
+
+<section class="comments-section">
+  <h2 class="comments-title" data-en="Comments" data-zh="评论">Comments</h2>
   <script src="https://utteranc.es/client.js"
           repo="brokensnow2/brokensnow2.github.io"
           issue-term="pathname"
@@ -12,4 +39,4 @@ layout: default
           crossorigin="anonymous"
           async>
   </script>
-</div>
+</section>

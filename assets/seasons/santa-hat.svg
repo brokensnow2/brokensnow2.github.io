@@ -1,6 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 50">
-  <path d="M21 36C25 23 29 7 42 6c9-1 14 5 16 12-7-5-12-3-14 2-1 5 4 9 7 16Z" fill="#d9434c" stroke="#9f303f" stroke-width="1.5" stroke-linejoin="round"/>
-  <path d="M31 30c3-11 7-16 13-18-5 5-5 12-2 19Z" fill="#ef6a68"/>
-  <path d="M20 33q14-3 29 0c8 1 9 11 2 13q-17 2-33-1c-7-2-5-11 2-12Z" fill="#fff9ef" stroke="#eadacf" stroke-width="1.5"/>
-  <circle cx="57" cy="18" r="6" fill="#fff9ef" stroke="#eadacf" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 64">
+  <defs>
+    <linearGradient id="hatVelvet" x1="18%" y1="8%" x2="84%" y2="88%">
+      <stop offset="0%" stop-color="#f14e58"/>
+      <stop offset="52%" stop-color="#d42739"/>
+      <stop offset="100%" stop-color="#9e1628"/>
+    </linearGradient>
+    <linearGradient id="hatSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9b9d" stop-opacity=".48"/>
+      <stop offset="100%" stop-color="#ff6b6e" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hatFur" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="62%" stop-color="#f3f8fd"/>
+      <stop offset="100%" stop-color="#d8e7f3"/>
+    </linearGradient>
+    <radialGradient id="hatPom" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f2f7fc"/>
+      <stop offset="100%" stop-color="#d2e2f0"/>
+    </radialGradient>
+    <clipPath id="hatCrownClip">
+      <path d="M14 44C15 27 23 11 38 9c12-1.5 21 5 27 18 1.5 3.5 2 6 1 8-3 1-7.5-1-10.5-4C52 27.5 49.5 23 47.5 20c1 7 3.5 15 6.5 24Z"/>
+    </clipPath>
+    <clipPath id="hatFurClip">
+      <path d="M9 47c-1.5-3.5 1-7.5 6-7 3-2.5 9-2.5 12-.5 4-2.5 10-2.5 14 0 4-2 10-1.5 12.5 1 4.5-.5 7.5 3.5 5.5 8 .5 4-4 6.5-9 5-4 2-10 2-13.5 0-4 2-10 2-13.5 0-4.5 1.5-11 1-13.5-2.5-2-1.5-2-3-.5-4Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Velvet crown -->
+  <path d="M14 44C15 27 23 11 38 9c12-1.5 21 5 27 18 1.5 3.5 2 6 1 8-3 1-7.5-1-10.5-4C52 27.5 49.5 23 47.5 20c1 7 3.5 15 6.5 24Z" fill="url(#hatVelvet)" stroke="#8c1625" stroke-width="1.35" stroke-linejoin="round"/>
+
+  <!-- Interior shading & fold depth -->
+  <g clip-path="url(#hatCrownClip)">
+    <path d="M18 42C19.5 26 27 13.5 39 11c-6.5 5.5-9.5 17-9 31Z" fill="url(#hatSheen)"/>
+    <path d="M23.5 24.5C28 15.5 35 11.5 44 11.5" fill="none" stroke="#ffb4b5" stroke-opacity=".45" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M47.5 20c2 5.5 5 9.5 8 11l-3 7.5c-3-6-4.5-12-5-18.5Z" fill="#6b0d1b" fill-opacity=".28"/>
+    <path d="M47.5 20c2 4 4.5 8 7.5 10.5" fill="none" stroke="#761020" stroke-opacity=".48" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M13 40q21-3.5 42 0v5H13Z" fill="#690d1a" fill-opacity=".22"/>
+    <circle cx="65.5" cy="34.5" r="5.2" fill="#690d1a" fill-opacity=".22"/>
+  </g>
+
+  <!-- Fluffy pom-pom -->
+  <path d="M68 26.5c3.5-1 7 1 6.5 4.5 2.5 2 2 6-1 7.5 0 3-4 4.5-7 2.5-3 1.5-6-1-5-4-2.5-2-2-6 1-7.5.5-3 3.5-4 5.5-3Z" fill="url(#hatPom)" stroke="#b7cde0" stroke-width="1.25" stroke-linejoin="round"/>
+  <circle cx="66.2" cy="31.2" r="2.1" fill="#ffffff" fill-opacity=".85"/>
+
+  <!-- Fluffy scalloped fur brim -->
+  <path d="M9 47c-1.5-3.5 1-7.5 6-7 3-2.5 9-2.5 12-.5 4-2.5 10-2.5 14 0 4-2 10-1.5 12.5 1 4.5-.5 7.5 3.5 5.5 8 .5 4-4 6.5-9 5-4 2-10 2-13.5 0-4 2-10 2-13.5 0-4.5 1.5-11 1-13.5-2.5-2-1.5-2-3-.5-4Z" fill="url(#hatFur)" stroke="#b7cde0" stroke-width="1.3" stroke-linejoin="round"/>
+  <g clip-path="url(#hatFurClip)">
+    <path d="M8 50.5c10 2.5 39 2.5 52-1v7H8Z" fill="#c3d8e9" fill-opacity=".42"/>
+    <path d="M13 42.5q10-2.2 21-1.2t20 1.4" fill="none" stroke="#ffffff" stroke-opacity=".9" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
 </svg>

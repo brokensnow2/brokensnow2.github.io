@@ -8,20 +8,13 @@ layout: default
     <span data-en="All moments" data-zh="全部动态">All moments</span>
   </a>
 
-  <header class="moment-detail-header">
-    <div class="moment-meta">
-      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
-      <span class="moment-type">{{ page.icon | default: "📝" }} {{ page.type_label | default: page.type | default: "随记" }}</span>
-    </div>
-  </header>
-
   {% if page.media %}
     <figure class="moment-detail-media">
       <img src="{{ page.media | relative_url }}" alt="{{ page.title }}">
     </figure>
   {% endif %}
 
-  <div class="moment-detail-content">
+  <div class="moment-detail-content post-content">
     {{ content }}
   </div>
 </article>
