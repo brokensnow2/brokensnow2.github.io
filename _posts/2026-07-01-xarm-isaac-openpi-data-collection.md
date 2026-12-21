@@ -77,7 +77,7 @@ third_party/isaac_sim_AGX/AGX_description/src/1557/urdf/1557_all/1557_all.usd
 
 这个 USD 里已经包含移动底盘、xArm、夹爪、云台相机和末端相机。
 
-![Isaac Sim 中加载的移动底盘和 xArm6 机器人](/assets/posts/xarm-isaac-openpi/isaac-robot-loaded.png)
+![Isaac Sim 中加载的移动底盘和 xArm6 机器人](/assets/posts/xarm-isaac-openpi/isaac-robot-loaded.webp)
 
 图中可以看到，默认材质下机器人整体偏白，和背景有些混在一起。后面我也在脚本里加了运行时材质绑定，让 xArm、夹爪、云台和底盘更容易区分。
 
@@ -115,7 +115,7 @@ fps: scalar / metadata
 
 也就是说，即使用 marker、IK 或 scripted expert 来控制机械臂，最终记录进数据集里的动作仍然保持为关节空间目标。这对后续和 openpi 的 xArm policy 对接会更直接。
 
-![episode_0000.npz 内部保存的字段](/assets/posts/xarm-isaac-openpi/episode-fields.png)
+![episode_0000.npz 内部保存的字段](/assets/posts/xarm-isaac-openpi/episode-fields.webp)
 
 ## 状态和动作为什么不能随便记
 
@@ -210,7 +210,7 @@ cd "$OPENPI_ROOT"
   --gripper-closed-position 0.5
 ```
 
-![使用 Isaac Sim 自带 python.sh 启动数据采集脚本](/assets/posts/xarm-isaac-openpi/launch-command.png)
+![使用 Isaac Sim 自带 python.sh 启动数据采集脚本](/assets/posts/xarm-isaac-openpi/launch-command.webp)
 
 ## 四个 Isaac / PhysX 基础概念
 
@@ -488,7 +488,7 @@ delta_q = np.clip(
 
 这不是完整的全局运动规划器。它不知道一条路径是否会碰撞，也可能在奇异点附近退化，但作为第一版采集入口已经够用：它能把“移动末端”的操作从六个关节目标里解放出来。
 
-![marker teleop 记录过程中的终端日志](/assets/posts/xarm-isaac-openpi/teleop-recording-log.png)
+![marker teleop 记录过程中的终端日志](/assets/posts/xarm-isaac-openpi/teleop-recording-log.webp)
 
 ## 给 marker 加工作空间限制
 
@@ -638,7 +638,7 @@ cd "$OPENPI_ROOT"
 /tmp/xarm_raw_data/episode_0000.npz
 ```
 
-![采集后生成的 episode_0000.npz](/assets/posts/xarm-isaac-openpi/episode-file.png)
+![采集后生成的 episode_0000.npz](/assets/posts/xarm-isaac-openpi/episode-file.webp)
 
 ## 保存后先检查，不要直接训练
 

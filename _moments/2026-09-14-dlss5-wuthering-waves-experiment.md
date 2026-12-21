@@ -6,7 +6,7 @@ type: graphics
 type_label: "图形实验"
 icon: "🧪"
 description: "Magpie 和 RenoDX 两条路线都试了一遍。日志确认 DLSSNR 真正执行过，代价是 45 FPS、满载和偶发崩溃。"
-media: /assets/posts/wuthering-waves-dlss5/magpie-on.png
+media: /assets/posts/wuthering-waves-dlss5/magpie-on.webp
 ---
 
 这几天拿 RTX 5060 Ti 16GB 折腾了一下刚发布的 DLSS 5，测试游戏是《鸣潮》3.6，分辨率 2560 × 1440。

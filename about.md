@@ -2,6 +2,7 @@
 layout: default
 title: About
 permalink: /about/
+hero_heading: true
 ---
 
 <p data-en-html="Hi, I'm <strong>Brokensnow2</strong>." data-zh-html="你好，我是 <strong>Brokensnow2</strong>。">Hi, I'm <strong>Brokensnow2</strong>.</p>

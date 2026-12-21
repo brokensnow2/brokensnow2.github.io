@@ -6,7 +6,7 @@ type: release
 type_label: "发布"
 icon: "🚀"
 description: "Strummer 和 ReaSync 已经整理进同一个仓库，根目录的 index.xml 也正式合并。现在不需要再手动复制五个 Lua 文件。"
-media: /assets/posts/reasync/sync-notice.png
+media: /assets/posts/reasync/sync-notice.webp
 ---
 
 仓库重构的最后一块今天补齐了：Strummer 和 ReaSync 各自保留目录、README 和版本号，根目录增加由官方 `reapack-index` 生成的 `index.xml`。ReaSync 的三个动作会注册到 REAPER，核心库和任务引擎则作为依赖一起安装。

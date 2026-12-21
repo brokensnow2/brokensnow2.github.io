@@ -5,8 +5,8 @@
 <header class="page-header hero{% if include.is_home %} hero--home{% elsif is_post %} hero--post{% elsif is_moment %} hero--moment{% else %} hero--page{% endif %}">
   <div class="hero-inner">
     {%- if include.is_home %}
-      <p class="hero-eyebrow">{{ site.title }} <span aria-hidden="true">·</span> {{ site.description }}</p>
-      <h1 class="project-name">{{ site.author | default: site.title }}</h1>
+      <p class="hero-eyebrow">{{ page.eyebrow | default: site.title }} <span aria-hidden="true">·</span> {{ page.eyebrow_note | default: site.description }}</p>
+      <p class="project-name">{{ site.author | default: site.title }}</p>
       <p class="project-tagline" data-en="Embodied AI · Vision-and-Language Navigation · Robotics — plus music, games and small hardware." data-zh="具身智能 · 视觉语言导航 · 机器人 —— 也写音乐、玩游戏、折腾硬件。">Embodied AI · Vision-and-Language Navigation · Robotics — plus music, games and small hardware.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="{{ '/posts/' | relative_url }}"><span data-en="Read the posts" data-zh="看文章">Read the posts</span> <span aria-hidden="true">→</span></a>
@@ -52,7 +52,11 @@
       <p class="project-tagline">{{ page.description }}</p>
       {%- endif %}
     {%- else %}
+      {%- if page.hero_heading %}
       <h1 class="project-name"{% if page.title_zh %} data-en="{{ page.title | escape }}" data-zh="{{ page.title_zh | escape }}"{% endif %}>{{ page.title | default: site.title }}</h1>
+      {%- else %}
+      <p class="project-name"{% if page.title_zh %} data-en="{{ page.title | escape }}" data-zh="{{ page.title_zh | escape }}"{% endif %}>{{ page.title | default: site.title }}</p>
+      {%- endif %}
       {%- if page.description %}
       <p class="project-tagline"{% if page.description_zh %} data-en="{{ page.description | escape }}" data-zh="{{ page.description_zh | escape }}"{% endif %}>{{ page.description }}</p>
       {%- endif %}

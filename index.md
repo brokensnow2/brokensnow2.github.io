@@ -1,5 +1,7 @@
 ---
-title: Home
+title: Brokensnow2
+eyebrow: "Building..."
+eyebrow_note: "Maybe something happened."
 layout: default
 ---
 

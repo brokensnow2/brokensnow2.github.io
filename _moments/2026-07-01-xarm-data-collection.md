@@ -6,7 +6,7 @@ type: robotics
 type_label: "机器人"
 icon: "🦾"
 description: "在 Isaac Sim 里打通 xArm6 的 marker teleop 和 episode 记录，也重新确认了一件事：机器人数据采集远不只是录一段视频。"
-media: /assets/posts/xarm-isaac-openpi/isaac-robot-loaded.png
+media: /assets/posts/xarm-isaac-openpi/isaac-robot-loaded.webp
 ---
 
 今天把移动底盘、xArm6、夹爪和相机在 Isaac Sim 里的数据采集链路串起来了。现在可以用 marker teleop 控制末端，同时把腕部图像、六个关节、夹爪状态、动作和语言指令写进同一个 episode。

@@ -14,10 +14,10 @@
   --nav-bg: var(--season-nav, #172234);
   --nav-ink: var(--season-nav-text, #e6edf5);
 
-  --muted: #5b6878;
-  --muted: color-mix(in srgb, var(--ink) 66%, #ffffff);
-  --faint: #8592a3;
-  --faint: color-mix(in srgb, var(--ink) 45%, #ffffff);
+  --muted: #546472;
+  --muted: color-mix(in srgb, var(--ink) 78%, #ffffff);
+  --faint: #667480;
+  --faint: color-mix(in srgb, var(--ink) 70%, #ffffff);
   --heading: var(--ink);
   --heading: color-mix(in srgb, var(--accent) 38%, var(--ink));
   --tint: #eef4ff;
@@ -291,7 +291,7 @@ img { max-width: 100%; height: auto; }
   background-color: #1e293b;
   background-image:
     linear-gradient(115deg, rgba(15, 23, 42, .86), rgba(30, 64, 175, .5)),
-    url("/assets/anime-header.jpg");
+    url("/assets/anime-header.webp");
   background-position: center 30%;
   background-size: cover;
 }
@@ -1372,7 +1372,7 @@ body.layout-post .post-layout.has-toc ~ .comments-section { margin-left: 0; }
   border-radius: 24px;
   background:
     linear-gradient(135deg, rgba(15, 23, 42, .25), rgba(30, 64, 175, .15)),
-    url("/assets/anime-header.jpg") 62% 28% / 520% auto;
+    url("/assets/anime-header.webp") 62% 28% / 520% auto;
   box-shadow: 0 0 0 4px var(--paper), 0 0 0 5px var(--line);
 }
 

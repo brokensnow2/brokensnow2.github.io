@@ -6,7 +6,7 @@ type: experiment
 type_label: "实验"
 icon: "🧪"
 description: "把 xArm episode 转成 LeRobot 数据集并开始微调 openpi。训练命令并不长，容易出错的是动作语义、归一化和字段对齐。"
-media: /assets/posts/xarm-isaac-openpi/episode-fields.png
+media: /assets/posts/xarm-isaac-openpi/episode-fields.webp
 ---
 
 数据采集之后，今天继续把 raw NPZ 转成 LeRobot 数据集，再接到 openpi 的训练配置里。链路终于完整地走到了 π0.5 checkpoint，但这次最深的感受是：**模型开始下降 loss，只能说明程序跑起来了，不能说明数据解释正确。**

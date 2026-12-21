@@ -74,7 +74,7 @@ Get-FileHash ".\nvngx_dlssnr.dll" -Algorithm SHA256
 
 先启动《鸣潮》，把显示模式设成窗口或无边框窗口，并关闭 HDR。然后运行 `Magpie.exe`，进入“缩放模式”并展开 `DLSSNR` 的参数页。
 
-![Magpie Experimental 的 DLSSNR 参数设置页](/assets/posts/wuthering-waves-dlss5/magpie-dlssnr-settings.png)
+![Magpie Experimental 的 DLSSNR 参数设置页](/assets/posts/wuthering-waves-dlss5/magpie-dlssnr-settings.webp)
 
 *这是我第一次打开参数页时截的图，图里的 `NR Style = 0`、`Skin Structure Strength = -1` 还是初始值，不是最后采用的参数。*
 
@@ -107,7 +107,7 @@ Select-String -Path ".\logs\magpie.log" `
 
 | 原图（Magpie OFF） | 开启 DLSSNR 后（Magpie ON） |
 | :---: | :---: |
-| ![《鸣潮》原始画面](/assets/posts/wuthering-waves-dlss5/magpie-off.png) | ![Magpie DLSSNR 开启后的《鸣潮》画面](/assets/posts/wuthering-waves-dlss5/magpie-on.png) |
+| ![《鸣潮》原始画面](/assets/posts/wuthering-waves-dlss5/magpie-off.webp) | ![Magpie DLSSNR 开启后的《鸣潮》画面](/assets/posts/wuthering-waves-dlss5/magpie-on.webp) |
 
 这条路线能正常启动，也能看到变化。不过最直接的感受是整体色调变暗了一些，环境材质和光照偶尔会更明显，人物脸部和二次元材质却不是一直更好。转动镜头时，效果也会忽强忽弱。
 
@@ -199,13 +199,13 @@ DLSS5 Generic: inline feature 18 evaluation succeeded (count=1)
 DLSS5 Generic: inline feature 18 evaluation succeeded (count=60)
 ```
 
-![RenoDX DLSS5 面板中的创建次数、评估次数与成功帧数](/assets/posts/wuthering-waves-dlss5/renodx-status-and-frame-count.png)
+![RenoDX DLSS5 面板中的创建次数、评估次数与成功帧数](/assets/posts/wuthering-waves-dlss5/renodx-status-and-frame-count.webp)
 
 *截图时状态是 `STANDBY/FAILED`，是因为我当时没开游戏里的 DLSS。*
 
 正常接上后，面板应该是下面这样：
 
-![RenoDX DLSS 5 正常运行时的 ACTIVE 状态](/assets/posts/wuthering-waves-dlss5/dlss_active.png)
+![RenoDX DLSS 5 正常运行时的 ACTIVE 状态](/assets/posts/wuthering-waves-dlss5/dlss_active.webp)
 
 ## 最后跑到了什么程度
 

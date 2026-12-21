@@ -6,7 +6,7 @@ type: gaming
 type_label: "游戏存档"
 icon: "❄️"
 description: "最后有效的组合不是手改 v1.9，而是 MikuSB v1.7、2026-05-02 Resources 和进程级 8888 代理。"
-media: /assets/posts/snowbreak-mikusb/normal-login.png
+media: /assets/posts/snowbreak-mikusb/normal-login.webp
 ---
 
 手里留着一份 2026 年 2 月 27 日的《尘白禁区》客户端，版本是 `3.5.0.159`。这两天做的事情，就是不让启动器覆盖这份文件，改用本地 GameServer 进入当时的内容。

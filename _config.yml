@@ -3,8 +3,9 @@ plugins:
   - jekyll-remote-theme
   - jekyll-feed
   - jekyll-sitemap
-title: "Building..."
-description: "Maybe something happened."
+title: "Brokensnow2"
+tagline: "Embodied AI · VLN · Robotics"
+description: "Notes on embodied AI, vision-and-language navigation, robotics, music, and whatever I happen to be tinkering with."
 author: Brokensnow2
 email: brokensnow2@gmail.com
 github_username: brokensnow2

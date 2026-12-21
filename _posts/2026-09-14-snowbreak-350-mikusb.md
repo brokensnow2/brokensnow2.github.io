@@ -256,7 +256,7 @@ Start-Process `
 
 最后，3.5.0.159 恢复了正常登录页：
 
-![《尘白禁区》3.5.0.159 恢复正常登录页](/assets/posts/snowbreak-mikusb/normal-login.png)
+![《尘白禁区》3.5.0.159 恢复正常登录页](/assets/posts/snowbreak-mikusb/normal-login.webp)
 
 *左上角能看到校验号 `3.5.0.159`。从这里使用游客登录，之后进入了主界面。*
 
@@ -311,7 +311,7 @@ Activity_Flag
 
 在换回 v1.7 前，我试过 MikuSB v1.9，并手动增加本地 `13443/31443` HTTPS endpoint，再用 hosts 把 `xgsdk.xoyo.games` 指到 `127.0.0.1`。当时抓到的连接是：
 
-![旧客户端连接本地 8888，同时对外部 13443 和 31443 发起连接](/assets/posts/snowbreak-mikusb/proxy-connections.png)
+![旧客户端连接本地 8888，同时对外部 13443 和 31443 发起连接](/assets/posts/snowbreak-mikusb/proxy-connections.webp)
 
 *两条到 `127.0.0.1:8888` 的连接已经建立，但对外部 `13443/31443` 的连接仍停在 `SynSent`。这张图帮我确认了代理链路只解决了一部分问题。*
 
